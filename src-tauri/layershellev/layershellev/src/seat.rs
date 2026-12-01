@@ -17,7 +17,6 @@ use wayland_protocols::wp::text_input::zv3::client::zwp_text_input_v3::ZwpTextIn
 
 use std::time::Duration;
 impl<T> WindowState<T> {
-    /// get a seat from state
     pub fn get_seat(&self) -> &WlSeat {
         self.seat_back.as_ref().unwrap()
     }
